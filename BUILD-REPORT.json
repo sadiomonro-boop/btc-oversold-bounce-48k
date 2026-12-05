@@ -1,8 +1,8 @@
 {
   "anchor": "drand bls-unchained-g1-rfc9380 52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971 round_min 34542812",
   "authorship_estimate_pct": 100,
-  "checks_passed": "4 passed / 1 failed / 14 skipped, 5 checked at submission (makefun check on code commit 22698f0b; the 1 failure is transcripts_present - no bundle yet, coordinator bundles and submits; build-side checks competition_open, snapshot, license_osi, entrypoint all pass)",
-  "commit": "22698f0bb6fc000f398f94d885039c2a13700a6b",
+  "checks_passed": "4 passed / 1 failed / 14 skipped, 5 checked at submission (makefun check on fixer commit 83dbda3f; the 1 failure is transcripts_present - no bundle yet, coordinator bundles and submits; build-side checks competition_open, snapshot, license_osi, entrypoint all pass)",
+  "commit": "83dbda3f58790b926ea0dce01a750160105239a2",
   "competition": "u-anii-rapid-btc-call-sprint-5befcdb8",
   "cutoff_gap": "final heat takes top 500 on the dev board; a valid entry very likely goes on while the field is under 500",
   "dev_rank": "unrated at build time (blind rounds)",
