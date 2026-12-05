@@ -9,15 +9,15 @@ The program itself fetches nothing: the grading sandbox has no
 network, so the line is fixed and byte-identical on every run.
 No trailing newline is written: the gate counts every character,
 and the tie-break favours the smaller text, so the file holds
-exactly the 140-character call and nothing else.
+exactly the 158-character call and nothing else.
 """
 
 from pathlib import Path
 
 ENTRY = (
-    "Bitcoin bounces to $48,000 in 48 hours after a -27% week: "
-    "the -17% flush to $42,615 cleared leveraged longs; "
-    "a close below $42,000 kills it."
+    "Bitcoin reclaims $46,000 and bounces to $48,000 in 48 hours: "
+    "the -17% oversold flush to $42,615 cleared leveraged longs; "
+    "a daily close below $42,615 kills it."
 )
 
 OUTPUT = Path("/output/entry.txt")

@@ -12,7 +12,7 @@ One-line Bitcoin call after the drop below $46,000: a bounce to $48,000 in 48 ho
 python3 main.py
 ```
 
-The program writes the 140-character call to `/output/entry.txt`, deterministically, with no network access.
+The program writes the 158-character call to `/output/entry.txt`, deterministically, with no network access.
 
 ---
 
